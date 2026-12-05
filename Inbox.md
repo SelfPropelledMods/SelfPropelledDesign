@@ -1,12 +1,12 @@
 ## Layer 2 mod proposals
 
 ### Vehicles only (depends_on: Vehicles)
-- [ ] **Automobiles**: cars, vans, trucks, buses; fuel stations, garages
-- [ ] **Motorbikes**: motorcycles, scooters, mopeds, ATVs, quads
-- [ ] **Machinery**: tractors, combine harvesters, excavators, cranes, forklifts
-- [ ] **Rails**: trains, trams, metro; upgraded tracks, stations
-- [ ] **Watercraft**: motorboats, yachts, jet skis, ferries, submarines
-- [ ] **Aviation**: planes, helicopters, airships, hot air balloons; runways, hangars
+- [x] **Automobiles**: cars, vans, trucks, buses; fuel stations, garages
+- [x] **Motorbikes**: motorcycles, scooters, mopeds, ATVs, quads
+- [x] **Machinery**: tractors, combine harvesters, excavators, cranes, forklifts
+- [x] **Rails**: trains, trams, metro; upgraded tracks, stations
+- [x] **Watercraft**: motorboats, yachts, jet skis, ferries, submarines
+- [x] **Aviation**: planes, helicopters, airships, hot air balloons; runways, hangars
 
 ### Sports only (depends_on: Sports)
 - [ ] **Field Sports**: football (soccer), rugby, American football, baseball, cricket, field hockey, lacrosse
