@@ -23,11 +23,11 @@
 - [x] **Fitness**: gym equipment, weights, treadmills
 
 ### Both (depends_on: Sports, Vehicles)
-- [ ] **Motorsports**: race cars, race bikes, karts, rally, drag racing; tracks, pit lanes, timing (optionally_depends_on: Automobiles, Motorbikes)
-- [ ] **Bikes & Boards** (working name): bicycles, BMX, skateboards, kick scooters, roller skates, unicycles; ramps, skateparks
-- [ ] **Paddle & Sail**: canoes, kayaks, rowing boats, sailboats, surfboards, windsurfing (optionally_depends_on: Watercraft)
-- [ ] **Snow Sports**: skis, snowboards, sleds, bobsleigh, luge (optionally_depends_on: Ice Sports)
-- [ ] **Air Sports**: gliders, hang gliders, paragliders, parachutes, skydiving (optionally_depends_on: Aviation)
+- [x] **Motorsports**: race cars, race bikes, karts, rally, drag racing; tracks, pit lanes, timing (optionally_depends_on: Automobiles, Motorbikes)
+- [x] **Bikes & Boards** (working name): bicycles, BMX, skateboards, kick scooters, roller skates, unicycles; ramps, skateparks
+- [x] **Paddle & Sail**: canoes, kayaks, rowing boats, sailboats, surfboards, windsurfing (optionally_depends_on: Watercraft)
+- [x] **Snow Sports**: skis, snowboards, sleds, bobsleigh, luge (optionally_depends_on: Ice Sports)
+- [x] **Air Sports**: gliders, hang gliders, paragliders, parachutes, skydiving (optionally_depends_on: Aviation)
 
 ### Open decisions
 - Motorsports: own race vehicles + optional Automobiles/Motorbikes, or layer 3 depending on them directly?
