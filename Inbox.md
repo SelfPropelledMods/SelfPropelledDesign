@@ -9,18 +9,18 @@
 - [x] **Aviation**: planes, helicopters, airships, hot air balloons; runways, hangars
 
 ### Sports only (depends_on: Sports)
-- [ ] **Field Sports**: football (soccer), rugby, American football, baseball, cricket, field hockey, lacrosse
-- [ ] **Court Sports**: basketball, volleyball, handball, futsal, netball
-- [ ] **Racket Sports**: tennis, badminton, table tennis, squash, padel
-- [ ] **Precision Sports**: golf, archery, darts, bowling, billiards, shooting
-- [ ] **Athletics**: running, hurdles, relay, long/high jump, pole vault, javelin, shot put, discus
-- [ ] **Combat Sports**: boxing, wrestling, fencing, judo, karate, MMA
-- [ ] **Gymnastics**: bars, rings, beam, vault, trampoline
-- [ ] **Climbing**: climbing walls, bouldering, parkour courses
-- [ ] **Aquatics**: swimming, diving, water polo, synchronized swimming
-- [ ] **Ice Sports**: ice hockey, curling, figure skating, speed skating
-- [ ] **Equestrian**: horse racing, show jumping, dressage, polo (vanilla horses)
-- [ ] **Fitness**: gym equipment, weights, treadmills
+- [x] **Field Sports**: football (soccer), rugby, American football, baseball, cricket, field hockey, lacrosse
+- [x] **Court Sports**: basketball, volleyball, handball, futsal, netball
+- [x] **Racket Sports**: tennis, badminton, table tennis, squash, padel
+- [x] **Precision Sports**: golf, archery, darts, bowling, billiards, shooting
+- [x] **Athletics**: running, hurdles, relay, long/high jump, pole vault, javelin, shot put, discus
+- [x] **Combat Sports**: boxing, wrestling, fencing, judo, karate, MMA
+- [x] **Gymnastics**: bars, rings, beam, vault, trampoline
+- [x] **Climbing**: climbing walls, bouldering, parkour courses
+- [x] **Aquatics**: swimming, diving, water polo, synchronized swimming
+- [x] **Ice Sports**: ice hockey, curling, figure skating, speed skating
+- [x] **Equestrian**: horse racing, show jumping, dressage, polo (vanilla horses)
+- [x] **Fitness**: gym equipment, weights, treadmills
 
 ### Both (depends_on: Sports, Vehicles)
 - [ ] **Motorsports**: race cars, race bikes, karts, rally, drag racing; tracks, pit lanes, timing (optionally_depends_on: Automobiles, Motorbikes)
