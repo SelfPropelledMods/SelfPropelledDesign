@@ -38,22 +38,22 @@
 Weapons is a layer 1 mod (depends_on: Core) holding shared weapon systems: projectile base, ammo handling, damage/stats (reach, attack speed, armor penetration, knockback, durability), weapon crafting station, weapon racks, stats tooltip.
 
 ### Firearms branch
-- [ ] **Firearms** (layer 2, depends_on: Weapons): shared gun framework: reloading, recoil, calibers, attachments
-  - [ ] **Handguns** (layer 3, depends_on: Firearms): revolvers, pistols, derringers, machine pistols
-  - [ ] **Long Guns** (layer 3, depends_on: Firearms): hunting rifles, assault rifles, sniper rifles, shotguns
-  - [ ] **Heavy Weapons** (layer 3, depends_on: Firearms): machine guns, RPGs, grenade launchers, flamethrowers (optionally_depends_on: Explosives)
-  - [ ] **Black Powder** (layer 3, depends_on: Firearms): muskets, flintlocks, blunderbusses, hand cannons
+- [x] **Firearms** (layer 2, depends_on: Weapons): shared gun framework: reloading, recoil, calibers, attachments
+  - [x] **Handguns** (layer 3, depends_on: Firearms): revolvers, pistols, derringers, machine pistols
+  - [x] **Long Guns** (layer 3, depends_on: Firearms): hunting rifles, assault rifles, sniper rifles, shotguns
+  - [x] **Heavy Weapons** (layer 3, depends_on: Firearms): machine guns, RPGs, grenade launchers, flamethrowers (optionally_depends_on: Explosives)
+  - [x] **Black Powder** (layer 3, depends_on: Firearms): muskets, flintlocks, blunderbusses, hand cannons
 
 ### Traditional weapons (layer 2, depends_on: Weapons)
-- [ ] **Blades**: swords, daggers, sabers, katanas, rapiers
-- [ ] **Polearms**: spears, lances, halberds, pikes, glaives
-- [ ] **Axes & Maces**: battleaxes, maces, warhammers, flails, morning stars
-- [ ] **Bows**: longbows, recurve bows, crossbows, slings
-- [ ] **Throwing**: javelins, throwing knives and axes, shuriken, boomerangs
+- [x] **Blades**: swords, daggers, sabers, katanas, rapiers
+- [x] **Polearms**: spears, lances, halberds, pikes, glaives
+- [x] **Axes & Maces**: battleaxes, maces, warhammers, flails, morning stars
+- [x] **Bows**: longbows, recurve bows, crossbows, slings
+- [x] **Throwing**: javelins, throwing knives and axes, shuriken, boomerangs
 
 ### Other (layer 2, depends_on: Weapons)
-- [ ] **Explosives**: grenades, dynamite, mines, C4
-- [ ] **Siege**: catapults, trebuchets, ballistas, cannons (optionally_depends_on: Vehicles)
+- [x] **Explosives**: grenades, dynamite, mines, C4
+- [x] **Siege**: catapults, trebuchets, ballistas, cannons (optionally_depends_on: Vehicles)
 
 ### Cross-family ideas
 - Sports + Weapons: archery, fencing, sport shooting (Precision Sports / Combat Sports could optionally depend on Bows / Blades)
